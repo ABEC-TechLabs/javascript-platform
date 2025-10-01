@@ -3,7 +3,7 @@
 ## Student Details
 - **Name:** Abu Bakr E Ceesay
 - **Course:** JavaScript Platform
-- **Lecturer:** [Your Lecturer’s Name]
+- **Lecturer:** Nugraha M.Kom
 
 ## Assignment
 Build an age calculator using Node.js and Moment.js.
