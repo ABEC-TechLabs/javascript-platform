@@ -1,0 +1,12 @@
+{
+  "name": "week-2-variables-operators",
+  "version": "1.0.0",
+  "description": "week 2 assignment: variables and operators in JavaScript",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "keywords": ["JavaScript", "Variables", "Operators", "assignment"],
+  "author": "Abu Bakr E Ceesay <abubakrceesay96@gmail.com>",
+  "license": "ISC"
+}
