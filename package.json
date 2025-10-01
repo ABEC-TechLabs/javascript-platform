@@ -1,0 +1,15 @@
+{
+  "name": "javascript-platform",
+  "version": "1.0.0",
+  "description": "Week 1 assignment: age calculator using Node.js and Moment.js",
+  "main": "week-1/assignment/app.js",
+  "scripts": {
+    "start": "node week-1/assignment/app.js"
+  },
+  "keywords": ["nodejs", "momentjs", "assignment", "age-calculator"],
+  "author": "Abu Bakr E Ceesay <abubakrceesay96@gmail.com>",
+  "license": "ISC",
+  "dependencies": {
+    "moment": "^2.30.1"
+  }
+}
