@@ -1,0 +1,30 @@
+# Week 5 package.json with your NPM publishing details
+@'
+{
+  "name": "modular-utils-by-abubakr",
+  "version": "1.0.0",
+  "description": "A modular Node.js utility library with math, string, date, and user management functions - Created by Abu Bakr E Ceesay",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "modular",
+    "utilities", 
+    "nodejs",
+    "math",
+    "string",
+    "date",
+    "users",
+    "abubakr"
+  ],
+  "author": "Abu Bakr E Ceesay <abubakrceesay96@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ABEC-TechLabs/javascript-platform"
+  },
+  "homepage": "https://github.com/ABEC-TechLabs/javascript-platform/tree/main/week-5/assignment"
+}
+'@ | Set-Content package.json
