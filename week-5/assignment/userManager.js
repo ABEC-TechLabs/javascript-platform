@@ -1,5 +1,3 @@
-# Update userManager.js to handle duplicates better
-@'
 // userManager.js - Handles user data management
 const users = [];
 
@@ -43,4 +41,3 @@ module.exports = {
     getUsersCount,
     clearUsers
 };
-'@ | Set-Content userManager.js
